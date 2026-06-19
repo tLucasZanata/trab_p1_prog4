@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\bin\Debug\net8.0\StrategyPatternFrete.exe
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\bin\Debug\net8.0\StrategyPatternFrete.deps.json
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\bin\Debug\net8.0\StrategyPatternFrete.runtimeconfig.json
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\bin\Debug\net8.0\StrategyPatternFrete.dll
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\bin\Debug\net8.0\StrategyPatternFrete.pdb
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.AssemblyInfo.cs
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.dll
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\refint\StrategyPatternFrete.dll
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.pdb
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\StrategyPatternFrete.genruntimeconfig.cache
+C:\Users\User\Desktop\Trab prog IV\StrategyPatternFrete\obj\Debug\net8.0\ref\StrategyPatternFrete.dll
